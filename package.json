@@ -1,0 +1,13 @@
+{
+  "name": "ai-content-assistant",
+  "version": "1.0.0",
+  "description": "AI内容助手 - 一键发布到小红书",
+  "main": "launcher.js",
+  "bin": "launcher.js",
+  "scripts": {
+    "start": "node launcher.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
